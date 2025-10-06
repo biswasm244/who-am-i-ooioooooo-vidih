@@ -1,0 +1,61 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="]8dC|UQ1zj-RpU(0jK;R" x="0" y="0"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="o:s,HSPAwO,se]2uGVOA"><field name="LEDS">`
+        # . # # # 
+        # . # . # 
+        # . # . # 
+        # . # . # 
+        # . # # #
+        `</field><next><block type="device_clear_display" id="PJTX+_Xm}$qzv$Y[yDdq"><next><block type="device_show_leds" id="P,U*e)e4,mAoon`5thIf"><field name="LEDS">`
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . . . # . 
+        . . . # .
+        `</field><next><block type="device_clear_display" id="kLF4l@.TKqhxA()V*w40"><next><block type="device_show_leds" id="@XXnjscUuiA]LTPowVWd"><field name="LEDS">`
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . # . # . 
+        . # # # .
+        `</field><next><block type="device_clear_display" id="T08c)l;?CC|H[et*?|]/"><next><block type="device_show_leds" id="AJr~VN0f0gQDz+^[wAf~"><field name="LEDS">`
+        . # # # . 
+        . . . # . 
+        . . # . . 
+        . . # . . 
+        . # . . .
+        `</field><next><block type="device_clear_display" id="0@z:dHer+)}|g9=c{$1N"><next><block type="device_show_leds" id="l|AEdHG}K8(hSYCx7GRh"><field name="LEDS">`
+        . . # # . 
+        . # . . . 
+        . # # # . 
+        . # . # . 
+        . # # # .
+        `</field><next><block type="device_clear_display" id="%fI|}FC::g3HDo5rB}zy"><next><block type="device_show_leds" id="V(dN:E+v*IVXIKygXV9t"><field name="LEDS">`
+        . # # # . 
+        . # . . . 
+        . # # . . 
+        . . . # . 
+        . # # . .
+        `</field><next><block type="device_clear_display" id="zbg,}:l]Shx}tFvYq-d,"><next><block type="device_show_leds" id="Qj11i!3jhOK|+FeEY8Zs"><field name="LEDS">`
+        . # . # . 
+        . # . # . 
+        . # # # . 
+        . . . # . 
+        . . . # .
+        `</field><next><block type="device_clear_display" id="uHk|KZ]%Feg$.!PbIdc;"><next><block type="device_show_leds" id="M-U{W3x*j51?qC!KR%[#"><field name="LEDS">`
+        . # # . . 
+        . . . # . 
+        . # # . . 
+        . . . # . 
+        . # # . .
+        `</field><next><block type="device_clear_display" id="NwLKWnC.LT{3jEcmnmW-"><next><block type="device_show_leds" id="j(owD4WH0?YK.-/}nQ[b"><field name="LEDS">`
+        . # # . . 
+        . . . # . 
+        . . . # . 
+        . # # . . 
+        . # # # .
+        `</field><next><block type="device_clear_display" id="`f~hS%,`xroI{aRl85lL"><next><block type="device_show_leds" id="lPBg!^oUK:pGtd0)I8wj"><field name="LEDS">`
+        . . # . . 
+        . # # . . 
+        . . # . . 
+        . . # . . 
+        . # # # .
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="gUJw:5xo;X^+;1Ha4|X@" x="240" y="-1"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_number" id="2nm-1DBQpyhSibJf`]9D"><value name="number"><shadow type="math_number" id="C,M6M|5B?oUK6Z1=*/5J"><field name="NUM">0</field></shadow><block type="device_random" id="@ZFVMG)(N.a#(Mb0M,sO"><value name="min"><shadow type="math_number" id="UFS,aGCn]gm?F[nCDw:u"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="2!*nV@`@$sOVN[?W.XlA"><field name="NUM">6</field></shadow></value></block></value></block></statement></block></xml>
